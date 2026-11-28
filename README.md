@@ -1,2 +1,3 @@
 # greatgreatnews-accounts
-Instagram account list for the great great news scan
+
+The Instagram accounts that the daily great great news scan (Make) reads from `accounts.json`.
